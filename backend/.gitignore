@@ -1,0 +1,82 @@
+# =======================
+# Environment Variables
+# =======================
+.env
+.env.*
+!.env.example
+
+# =======================
+# Python
+# =======================
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+.hypothesis/
+htmlcov/
+.tox/
+
+# =======================
+# Data
+# =======================
+data/*
+!data/.gitkeep
+
+# =======================
+# Credentials
+# =======================
+credentials.json
+google_token.json
+token.json
+*.pem
+*.key
+
+# =======================
+# Vector Database
+# =======================
+qdrant_storage/
+qdrant_data/
+
+# =======================
+# LangGraph Checkpoints
+# =======================
+checkpoints/
+state/
+.langgraph/
+
+# =======================
+# Build
+# =======================
+dist/
+build/
+*.egg-info/
+
+# =======================
+# OS Files
+# =======================
+.DS_Store
+Thumbs.db
+
+# =======================
+# Logs
+# =======================
+logs/
+*.log
+
+# =======================
+# Misc
+# =======================
+lib/
+.cache/
+.tmp/
